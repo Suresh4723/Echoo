@@ -19,7 +19,7 @@ export default function App() {
     setTracks([]);
 
     try {
-      const res = await axios.post("http://localhost:5000/recommend", { mood });
+      const res = await axios.post("https://echoo-1ugm.onrender.com/recommend", { mood });
       setTracks(res.data.tracks || []);
       if (!res.data.tracks?.length) {
         setError("No songs found. Try another mood.");
